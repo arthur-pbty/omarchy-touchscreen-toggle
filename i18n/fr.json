@@ -1,0 +1,6 @@
+{
+  "title": "Écran tactile",
+  "tooltip.on": "Écran tactile activé, cliquer pour le désactiver",
+  "tooltip.off": "Écran tactile désactivé, cliquer pour l'activer",
+  "failed": "Impossible de changer l'état de l'écran tactile. Cette machine en a-t-elle un ?"
+}

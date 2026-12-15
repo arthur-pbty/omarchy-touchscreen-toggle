@@ -1,0 +1,6 @@
+{
+  "title": "Touchscreen",
+  "tooltip.on": "Touchscreen on, click to turn it off",
+  "tooltip.off": "Touchscreen off, click to turn it on",
+  "failed": "Could not switch the touchscreen. Is there one on this machine?"
+}
